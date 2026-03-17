@@ -1,0 +1,20 @@
+<?php
+
+namespace {{ namespace }};
+
+use Illuminate\Http\Request;
+use {{ rootNamespace }}Transformers\BaseTransformer;
+use {{ namespacedModel }};
+
+class {{ class }} extends Controller
+{
+    /**
+     * @var {{ model }} The primary model associated with this controller
+     */
+    public static $model = {{ model }}::class;
+
+    /**
+     * @var null|BaseTransformer The transformer this controller should use, if overriding the model & default
+     */
+    public static $transformer = null;
+}
