@@ -1,0 +1,1 @@
+Scalable Laravel REST API with JWT Authentication, RBAC, Product Management, Orders, Payment Gateway Integration, Redis Caching, Queue Processing, MySQL Optimization, Docker, and OpenAPI documentation.
